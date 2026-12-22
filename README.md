@@ -10,9 +10,6 @@ An interactive **Power BI** dashboard exploring Spotify streaming patterns, arti
 ## Project Overview
 This report visualizes Spotify dataset patterns to make track trends, top artists/songs, and listener insights easy to explore through interactive charts and filters.
 
-## Dashboard Preview
-![Spotify Power BI Dashboard](dashboard.png)
-
 ## Files
 - `spotify_data_analysis.pbix` — Interactive Power BI dashboard file
 
